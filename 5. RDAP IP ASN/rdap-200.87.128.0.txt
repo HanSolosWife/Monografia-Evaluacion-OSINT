@@ -1,0 +1,266 @@
+{
+   "rdapConformance":[
+      "rdap_level_0",
+      "cidr0",
+      "lacnic_level_0"
+   ],
+   "notices":[
+      {
+         "title":"Terms and Conditions",
+         "description":[
+            "This is the LACNIC RDAP service. Objects are in RDAP format."
+         ],
+         "links":[
+            {
+               "value":"https://www.lacnic.net/registration-data-access-protocol",
+               "rel":"terms-of-service",
+               "href":"https://www.lacnic.net/registration-data-access-protocol",
+               "type":"text/html"
+            }
+         ]
+      }
+   ],
+   "remarks":[
+      {
+         "description":[
+		"Network: 200.87.128.0/17"
+         ],
+         "title":"remarks"
+      }
+   ],
+   "links":[
+      {
+         "value":"https://rdap.lacnic.net/rdap/ip/200.87.128.0/17",
+         "rel":"self",
+         "type":"application/rdap+json",
+         "href":"https://rdap.lacnic.net/rdap/ip/200.87.128.0/17"
+      },
+      {
+         "value":"https://rdap.lacnic.net/rdap/ip/200.87.128.0/17",
+         "rel":"up",
+         "type":"application/rdap+json",
+         "href":"https://rdap.lacnic.net/rdap/ip/200.0.0.0/8"
+      }
+   ],
+   "events":[
+      {
+         "eventAction":"registration",
+         "eventDate":"2003-05-16T12:00:00Z"
+      },
+      {
+         "eventAction":"last changed",
+         "eventDate":"2003-05-16T12:00:00Z"
+      }
+   ],
+   "objectClassName":"ip network",
+   "handle":"200.87.128.0/17",
+   "parentHandle":"200.0.0.0/8",
+   "startAddress":"200.87.128.0",
+   "endAddress":"200.87.255.255",
+   "ipVersion":"v4",
+   "name":"200.87.128.0 - 200.87.255.255",
+   "type":"ALLOCATED",
+   "status":[ "active" ],
+   "entities":[
+      {
+         "objectClassName":"entity",
+         "handle":"BO-ESEN-LACNIC",
+         "roles":[
+            "registrant"
+         ],
+         "vcardArray":[
+            "vcard",
+            [
+               [
+                  "version",{},
+                  "text",
+                  "4.0"
+               ],
+               [
+                  "fn",{},
+                  "text",
+                  "EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA"
+               ],
+               [
+                  "kind",{},
+                  "text",
+                  "org"
+               ],
+               [
+                  "adr",
+                  {
+                     "label": "Edificio Tower P.9\nFederico Zuazo\nLa Paz\nBOL\nBO"
+                  },
+                  "text",
+                  [
+                     "",
+                     "Edificio Tower P.9",
+                     "Federico Zuazo",
+                     "La Paz",
+                     "",
+                     "BOL",
+                     "BO"
+                  ]
+               ],
+               [
+                  "tel",{"type":"voice"},
+                  "text",
+                  "+591  22141010#2989"
+               ]
+             ]
+         ],
+         "events":[
+            {
+               "eventAction":"registration",
+               "eventDate":"2003-02-27T12:00:00Z"
+            },
+            {
+               "eventAction":"last changed",
+               "eventDate":"2025-05-21T12:31:47Z"
+            }
+         ],
+         "links":[
+            {
+               "value":"https://rdap.lacnic.net/rdap/entity/BO-ESEN-LACNIC",
+               "rel":"self",
+               "type":"application/rdap+json",
+               "href":"https://rdap.lacnic.net/rdap/entity/BO-ESEN-LACNIC"
+            }
+         ]
+      },
+      {
+         "objectClassName":"entity",
+         "handle":"MIL",
+         "roles":[
+            "administrative", "technical", "abuse"
+         ],
+         "vcardArray":[
+            "vcard",
+            [
+               [
+                  "version",{},
+                  "text",
+                  "4.0"
+               ],
+               [
+                  "fn",{},
+                  "text",
+                  "Marco Ballivian Menacho"
+               ],
+               [
+                  "kind",{},
+                  "text",
+                  "individual"
+               ],
+               [
+                  "adr",
+                  {
+                     "label": "Piso 7\nCalle Ayacucho, zona central\nLa Paz\nBO\nBO"
+                  },
+                  "text",
+                  [
+                     "",
+                     "Piso 7",
+                     "Calle Ayacucho, zona central",
+                     "La Paz",
+                     "",
+                     "BO",
+                     "BO"
+                  ]
+               ],
+               [
+                  "tel",{"type":"voice"},
+                  "text",
+                  "+591  22141010#2947"
+               ],
+               [
+                  "email",{},
+                  "text",
+                  "mmballiv@entel.bo"
+               ],
+               [
+                  "lang",
+                  {},
+                  "language-tag",
+                  "es"
+               ]
+             ]
+         ],
+         "events":[
+            {
+               "eventAction":"registration",
+               "eventDate":"2003-02-27T12:00:00Z"
+            },
+            {
+               "eventAction":"last changed",
+               "eventDate":"2024-05-21T16:33:39Z"
+            }
+         ],
+         "links":[
+            {
+               "value":"https://rdap.lacnic.net/rdap/entity/MIL",
+               "rel":"self",
+               "type":"application/rdap+json",
+               "href":"https://rdap.lacnic.net/rdap/entity/MIL"
+            }
+         ]
+      }
+   ],
+   "lacnic_originAutnum":[],
+   "lacnic_legalRepresentative":"Entel S.A. - Entelnet",
+   "lacnic_reverseDelegations":[
+      {
+         "startAddress":"200.87.128.0",
+         "endAddress":"200.87.255.255",
+         "nameservers":[
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS2.ENTELNET.BO.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-14T07:01:30Z",
+                     "status":[
+                        "20260714 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-14T07:01:30Z"
+                  }
+               ]
+            },
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS.ENTELNET.BO.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-14T07:01:30Z",
+                     "status":[
+                        "20260714 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-14T07:01:30Z"
+                  }
+               ]
+            }
+         ],
+         "secureDNS": {
+         "zoneSigned": false,
+         "delegationSigned": false,
+         "dsData":[
+         ]         
+   }
+      }
+   ],
+   "cidr0_cidrs":[
+      {
+         "v4prefix":"200.87.128.0",
+         "length": 17
+      }
+   ],
+   "port43":"whois.lacnic.net"
+}

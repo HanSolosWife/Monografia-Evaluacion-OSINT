@@ -1,0 +1,249 @@
+{
+   "rdapConformance":[
+      "rdap_level_0",
+      "cidr0",
+      "lacnic_level_0"
+   ],
+   "notices":[
+      {
+         "title":"Terms and Conditions",
+         "description":[
+            "This is the LACNIC RDAP service. Objects are in RDAP format."
+         ],
+         "links":[
+            {
+               "value":"https://www.lacnic.net/registration-data-access-protocol",
+               "rel":"terms-of-service",
+               "href":"https://www.lacnic.net/registration-data-access-protocol",
+               "type":"text/html"
+            }
+         ]
+      }
+   ],
+   "remarks":[
+      {
+         "description":[
+		"Network: 186.121.192.0/18"
+         ],
+         "title":"remarks"
+      }
+   ],
+   "links":[
+      {
+         "value":"https://rdap.lacnic.net/rdap/ip/186.121.192.0/18",
+         "rel":"self",
+         "type":"application/rdap+json",
+         "href":"https://rdap.lacnic.net/rdap/ip/186.121.192.0/18"
+      },
+      {
+         "value":"https://rdap.lacnic.net/rdap/ip/186.121.192.0/18",
+         "rel":"up",
+         "type":"application/rdap+json",
+         "href":"https://rdap.lacnic.net/rdap/ip/186.0.0.0/8"
+      }
+   ],
+   "events":[
+      {
+         "eventAction":"registration",
+         "eventDate":"2012-02-17T16:14:52Z"
+      },
+      {
+         "eventAction":"last changed",
+         "eventDate":"2012-02-17T16:14:52Z"
+      }
+   ],
+   "objectClassName":"ip network",
+   "handle":"186.121.192.0/18",
+   "parentHandle":"186.0.0.0/8",
+   "startAddress":"186.121.192.0",
+   "endAddress":"186.121.255.255",
+   "ipVersion":"v4",
+   "name":"186.121.192.0 - 186.121.255.255",
+   "type":"ALLOCATED",
+   "status":[ "active" ],
+   "entities":[
+      {
+         "objectClassName":"entity",
+         "handle":"BO-ACBS1-LACNIC",
+         "roles":[
+            "registrant"
+         ],
+         "vcardArray":[
+            "vcard",
+            [
+               [
+                  "version",{},
+                  "text",
+                  "4.0"
+               ],
+               [
+                  "fn",{},
+                  "text",
+                  "AXS Bolivia S. A."
+               ],
+               [
+                  "kind",{},
+                  "text",
+                  "org"
+               ],
+               [
+                  "adr",
+                  {
+                     "label": "zona Calacoto\nc. Julio Pati\u00F1o esquina calle. Nro. 18\nLa Paz\n1650\nBO"
+                  },
+                  "text",
+                  [
+                     "",
+                     "zona Calacoto",
+                     "c. Julio Pati\u00F1o esquina calle. Nro. 18",
+                     "La Paz",
+                     "",
+                     "1650",
+                     "BO"
+                  ]
+               ],
+               [
+                  "tel",{"type":"voice"},
+                  "text",
+                  "+591  22971111#1110"
+               ]
+             ]
+         ],
+         "events":[
+            {
+               "eventAction":"registration",
+               "eventDate":"2003-02-03T12:00:00Z"
+            },
+            {
+               "eventAction":"last changed",
+               "eventDate":"2026-06-29T20:07:40Z"
+            }
+         ],
+         "links":[
+            {
+               "value":"https://rdap.lacnic.net/rdap/entity/BO-ACBS1-LACNIC",
+               "rel":"self",
+               "type":"application/rdap+json",
+               "href":"https://rdap.lacnic.net/rdap/entity/BO-ACBS1-LACNIC"
+            }
+         ]
+      },
+      {
+         "objectClassName":"entity",
+         "handle":"RLG2",
+         "roles":[
+            "administrative", "technical", "abuse"
+         ],
+         "vcardArray":[
+            "vcard",
+            [
+               [
+                  "version",{},
+                  "text",
+                  "4.0"
+               ],
+               [
+                  "fn",{},
+                  "text",
+                  "Roberto Loza Guachalla"
+               ],
+               [
+                  "kind",{},
+                  "text",
+                  "individual"
+               ],
+               [
+                  "adr",
+                  {
+                     "label": "Calle Pati\u00F1o esq 18 de Calacoto\nLa Paz\n00000\nBO"
+                  },
+                  "text",
+                  [
+                     "",
+                     "",
+                     "Calle Pati\u00F1o esq 18 de Calacoto",
+                     "La Paz",
+                     "",
+                     "00000",
+                     "BO"
+                  ]
+               ],
+               [
+                  "tel",{"type":"voice"},
+                  "text",
+                  "+591 2 2971111#1113"
+               ],
+               [
+                  "email",{},
+                  "text",
+                  "rloza@acelerate.com"
+               ],
+               [
+                  "lang",
+                  {},
+                  "language-tag",
+                  "es"
+               ]
+             ]
+         ],
+         "events":[
+            {
+               "eventAction":"registration",
+               "eventDate":"2009-07-30T14:01:30Z"
+            },
+            {
+               "eventAction":"last changed",
+               "eventDate":"2022-03-03T00:09:59Z"
+            }
+         ],
+         "links":[
+            {
+               "value":"https://rdap.lacnic.net/rdap/entity/RLG2",
+               "rel":"self",
+               "type":"application/rdap+json",
+               "href":"https://rdap.lacnic.net/rdap/entity/RLG2"
+            }
+         ]
+      }
+   ],
+   "lacnic_originAutnum":[],
+   "lacnic_legalRepresentative":"Edgar del Carpio Oporto",
+   "lacnic_reverseDelegations":[
+      {
+         "startAddress":"186.121.192.0",
+         "endAddress":"186.121.255.255",
+         "nameservers":[
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS1.ACELERATE.COM.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-10T07:05:04Z",
+                     "status":[
+                        "20260710 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-10T07:05:04Z"
+                  }
+               ]
+            }
+         ],
+         "secureDNS": {
+         "zoneSigned": false,
+         "delegationSigned": false,
+         "dsData":[
+         ]         
+   }
+      }
+   ],
+   "cidr0_cidrs":[
+      {
+         "v4prefix":"186.121.192.0",
+         "length": 18
+      }
+   ],
+   "port43":"whois.lacnic.net"
+}

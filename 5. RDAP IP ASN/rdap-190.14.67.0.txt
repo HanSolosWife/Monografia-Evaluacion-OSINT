@@ -1,0 +1,300 @@
+{
+   "rdapConformance":[
+      "rdap_level_0",
+      "cidr0",
+      "lacnic_level_0"
+   ],
+   "notices":[
+      {
+         "title":"Terms and Conditions",
+         "description":[
+            "This is the LACNIC RDAP service. Objects are in RDAP format."
+         ],
+         "links":[
+            {
+               "value":"https://www.lacnic.net/registration-data-access-protocol",
+               "rel":"terms-of-service",
+               "href":"https://www.lacnic.net/registration-data-access-protocol",
+               "type":"text/html"
+            }
+         ]
+      }
+   ],
+   "remarks":[
+      {
+         "description":[
+		"Network: 190.14.64.0/18"
+         ],
+         "title":"remarks"
+      }
+   ],
+   "links":[
+      {
+         "value":"https://rdap.lacnic.net/rdap/ip/190.14.64.0/18",
+         "rel":"self",
+         "type":"application/rdap+json",
+         "href":"https://rdap.lacnic.net/rdap/ip/190.14.64.0/18"
+      },
+      {
+         "value":"https://rdap.lacnic.net/rdap/ip/190.14.64.0/18",
+         "rel":"up",
+         "type":"application/rdap+json",
+         "href":"https://rdap.lacnic.net/rdap/ip/190.0.0.0/8"
+      }
+   ],
+   "events":[
+      {
+         "eventAction":"registration",
+         "eventDate":"2014-04-28T12:55:41Z"
+      },
+      {
+         "eventAction":"last changed",
+         "eventDate":"2014-04-28T12:55:41Z"
+      }
+   ],
+   "objectClassName":"ip network",
+   "handle":"190.14.64.0/18",
+   "parentHandle":"190.0.0.0/8",
+   "startAddress":"190.14.64.0",
+   "endAddress":"190.14.127.255",
+   "ipVersion":"v4",
+   "name":"190.14.64.0 - 190.14.127.255",
+   "type":"ALLOCATED",
+   "status":[ "active" ],
+   "entities":[
+      {
+         "objectClassName":"entity",
+         "handle":"BO-MEGA-LACNIC",
+         "roles":[
+            "registrant"
+         ],
+         "vcardArray":[
+            "vcard",
+            [
+               [
+                  "version",{},
+                  "text",
+                  "4.0"
+               ],
+               [
+                  "fn",{},
+                  "text",
+                  "MEGALINK S.R.L."
+               ],
+               [
+                  "kind",{},
+                  "text",
+                  "org"
+               ],
+               [
+                  "adr",
+                  {
+                     "label": "-\nAv. Sanchez Lima 2520 Ed Anibal PB-2\nLa Paz\n0\nBO"
+                  },
+                  "text",
+                  [
+                     "",
+                     "-",
+                     "Av. Sanchez Lima 2520 Ed Anibal PB-2",
+                     "La Paz",
+                     "",
+                     "0",
+                     "BO"
+                  ]
+               ],
+               [
+                  "tel",{"type":"voice"},
+                  "text",
+                  "+591  71522149#0000"
+               ]
+             ]
+         ],
+         "events":[
+            {
+               "eventAction":"registration",
+               "eventDate":"2003-02-26T12:00:00Z"
+            },
+            {
+               "eventAction":"last changed",
+               "eventDate":"2026-05-14T15:50:20Z"
+            }
+         ],
+         "links":[
+            {
+               "value":"https://rdap.lacnic.net/rdap/entity/BO-MEGA-LACNIC",
+               "rel":"self",
+               "type":"application/rdap+json",
+               "href":"https://rdap.lacnic.net/rdap/entity/BO-MEGA-LACNIC"
+            }
+         ]
+      },
+      {
+         "objectClassName":"entity",
+         "handle":"JAG",
+         "roles":[
+            "administrative", "technical", "abuse"
+         ],
+         "vcardArray":[
+            "vcard",
+            [
+               [
+                  "version",{},
+                  "text",
+                  "4.0"
+               ],
+               [
+                  "fn",{},
+                  "text",
+                  "Javier Galvez"
+               ],
+               [
+                  "kind",{},
+                  "text",
+                  "individual"
+               ],
+               [
+                  "adr",
+                  {
+                     "label": "PB-2\nAv. Sanchez Lima 2520 Ed. Anibal\nLa Paz\n00000\nBO"
+                  },
+                  "text",
+                  [
+                     "",
+                     "PB-2",
+                     "Av. Sanchez Lima 2520 Ed. Anibal",
+                     "La Paz",
+                     "",
+                     "00000",
+                     "BO"
+                  ]
+               ],
+               [
+                  "tel",{"type":"voice"},
+                  "text",
+                  "+591  71522149#0000"
+               ],
+               [
+                  "email",{},
+                  "text",
+                  "jcgalvez@megalink.com"
+               ],
+               [
+                  "lang",
+                  {},
+                  "language-tag",
+                  "es"
+               ]
+             ]
+         ],
+         "events":[
+            {
+               "eventAction":"registration",
+               "eventDate":"2002-10-02T12:00:00Z"
+            },
+            {
+               "eventAction":"last changed",
+               "eventDate":"2022-01-13T18:04:45Z"
+            }
+         ],
+         "links":[
+            {
+               "value":"https://rdap.lacnic.net/rdap/entity/JAG",
+               "rel":"self",
+               "type":"application/rdap+json",
+               "href":"https://rdap.lacnic.net/rdap/entity/JAG"
+            }
+         ]
+      }
+   ],
+   "lacnic_originAutnum":[],
+   "lacnic_legalRepresentative":"Javier Galvez",
+   "lacnic_reverseDelegations":[
+      {
+         "startAddress":"190.14.64.0",
+         "endAddress":"190.14.127.255",
+         "nameservers":[
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS2.MEGALINK.COM.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z",
+                     "status":[
+                        "20260714 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z"
+                  }
+               ]
+            },
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS3.MEGALINK.COM.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z",
+                     "status":[
+                        "20260714 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z"
+                  }
+               ]
+            },
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS4.MEGALINK.COM.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z",
+                     "status":[
+                        "20260714 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z"
+                  }
+               ]
+            },
+            {
+               "objectClassName":"nameserver",
+               "ldhName":"NS5.MEGALINK.COM.",
+               "events":[
+                  {
+                     "eventAction":"delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z",
+                     "status":[
+                        "20260714 AA"
+                     ]
+                  },
+                  {
+                     "eventAction":"last correct delegation check",
+                     "eventDate":"2026-07-14T07:14:21Z"
+                  }
+               ]
+            }
+         ],
+         "secureDNS": {
+         "zoneSigned": false,
+         "delegationSigned": false,
+         "dsData":[
+         ]         
+   }
+      }
+   ],
+   "cidr0_cidrs":[
+      {
+         "v4prefix":"190.14.64.0",
+         "length": 18
+      }
+   ],
+   "port43":"whois.lacnic.net"
+}
